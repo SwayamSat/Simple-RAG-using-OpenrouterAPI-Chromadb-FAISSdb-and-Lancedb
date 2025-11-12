@@ -59,7 +59,10 @@ Open and run the `simplerag.ipynb` notebook in Jupyter or VS Code to:
 
 ## Screenshots
 
-![alt text](image.png)
+<img width="1428" height="757" alt="Screenshot 2025-11-13 010920" src="https://github.com/user-attachments/assets/b9a53761-ce8d-4be4-b06c-27c1559a723a" />
+<img width="1411" height="717" alt="Screenshot 2025-11-13 010534" src="https://github.com/user-attachments/assets/8d7847fa-e678-4e54-a2fb-78c119ae6de4" />
+<img width="1422" height="780" alt="Screenshot 2025-11-13 010513" src="https://github.com/user-attachments/assets/13ed9277-32c0-470d-8c8c-c5a3dbf81fd1" />
+
 
 ## Vector Stores Comparison
 
